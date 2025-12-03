@@ -1,1 +1,1 @@
-## Bienvenido al Wiki del proyecto Universidad del Curso de JavaScript
+## Bienvenido a la Wiki del proyecto Universidad del Curso de JavaScript
